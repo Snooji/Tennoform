@@ -1606,7 +1606,7 @@
 "Requiem II":{"n":"Requiem II","era":"Requiem","rw":[["Exilus Weapon Adapter Blueprint","R"],["Jahu","U"],["Vome","U"],["1200X Kuva","U"],["Ayatan Amber Star","U"],["Riven Sliver","U"]],"loc":[],"v":1},
 "Requiem III":{"n":"Requiem III","era":"Requiem","rw":[["Exilus Weapon Adapter Blueprint","R"],["Ris","U"],["Fass","U"],["1200X Kuva","U"],["Ayatan Amber Star","U"],["Riven Sliver","U"]],"loc":[],"v":1},
 "Requiem IV":{"n":"Requiem IV","era":"Requiem","rw":[["Exilus Weapon Adapter Blueprint","R"],["Netra","U"],["Khra","U"],["1200X Kuva","U"],["Ayatan Amber Star","U"],["Riven Sliver","U"]],"loc":[],"v":1},
-"Axi C13":{"n":"Axi C13","era":"Axi","rw":[["Caliban Prime Neuroptics Blueprint","R"],["Voruna Prime Chassis Blueprint","U"],["Braton Prime Receiver","U"],["Sarofang Prime Handle","U"],["Forma Blueprint","U"],["Bronco Prime Barrel","U"]],"loc":[],"v":1}
+"Axi C13":{"n":"Axi C13","era":"Axi","rw":[["Caliban Prime Neuroptics Blueprint","R"],["Voruna Prime Chassis Blueprint","U"],["Braton Prime Receiver","U"],["Sarofang Prime Handle","U"],["Forma Blueprint","U"],["Bronco Prime Barrel","U"]],"loc":[]}
 },
 "partrel":{
 "Akstiletto Prime Barrel":[["Axi A1","U"],["Axi H2","U"],["Lith A5","U"],["Lith H1","U"],["Meso K1","U"],["Meso V6","U"]],
@@ -8516,9 +8516,9 @@
 "Axi C13 Relic":"axi_c13_relic"
 },
 "meta":{
-"built":"Nov 14, 2026",
+"built":"Nov 28, 2026",
 "prices":"Oct 4, 2026",
-"wfcd":"1.1276.51",
+"wfcd":"1.1276.52",
 "sheetXp":423000
 },
 "synd":[
